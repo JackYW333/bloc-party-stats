@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-11-28T15:23:26.740Z",
+  "lastUpdated": "2026-11-29T11:44:33.084Z",
   "total": 1179,
-  "totalWithSetlist": 948,
+  "totalWithSetlist": 949,
   "setlists": [
     {
       "id": "b4fb9b2",
@@ -29,7 +29,127 @@
       "lng": -1.466,
       "tour": "Bloc Party and Interpol UK & EU Co-Headline Tour",
       "setlistFmUrl": "https://www.setlist.fm/setlist/bloc-party/2026/utilita-arena-sheffield-sheffield-england-1b4fb9b8.html",
-      "songs": []
+      "songs": [
+        {
+          "name": "22.01.22",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Love Bombs",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "In Situ",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Not Your Problem",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Rotherhithe",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Song for Clay (Disappear Here)",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Banquet",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Traps",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Two More Years",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Lagoon Blue",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Hunting for Witches",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Positive Tension",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "The Love Within",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Moving On",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Helicopter",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "This Modern Love",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Ratchet",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        }
+      ]
     },
     {
       "id": "b4fb9ba",
@@ -46,6 +166,13 @@
       "songs": [
         {
           "name": "Coming On Strong",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "22.01.22",
           "tape": false,
           "encore": 0,
           "cover": null,
@@ -80,27 +207,6 @@
           "info": null
         },
         {
-          "name": "Helicopter",
-          "tape": false,
-          "encore": 0,
-          "cover": null,
-          "info": null
-        },
-        {
-          "name": "Flux",
-          "tape": false,
-          "encore": 0,
-          "cover": null,
-          "info": null
-        },
-        {
-          "name": "Ratchet",
-          "tape": false,
-          "encore": 0,
-          "cover": null,
-          "info": null
-        },
-        {
           "name": "Clark Kent",
           "tape": false,
           "encore": 0,
@@ -122,20 +228,6 @@
           "info": null
         },
         {
-          "name": "She's Hearing Voices",
-          "tape": false,
-          "encore": 0,
-          "cover": null,
-          "info": null
-        },
-        {
-          "name": "This Modern Love",
-          "tape": false,
-          "encore": 0,
-          "cover": null,
-          "info": null
-        },
-        {
           "name": "Lagoon Blue",
           "tape": false,
           "encore": 0,
@@ -151,6 +243,41 @@
         },
         {
           "name": "Rotherhithe",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Helicopter",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "She's Hearing Voices",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "This Modern Love",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Flux",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Ratchet",
           "tape": false,
           "encore": 0,
           "cover": null,
@@ -179,7 +306,35 @@
           "info": null
         },
         {
+          "name": "Love Bombs",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
           "name": "Mercury",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "So He Begins to Lie",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Rotherhithe",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Song for Clay (Disappear Here)",
           "tape": false,
           "encore": 0,
           "cover": null,
@@ -193,7 +348,56 @@
           "info": null
         },
         {
+          "name": "Traps",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "One More Chance",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "I Still Remember",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Blue",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
           "name": "Hunting for Witches",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Positive Tension",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "The Love Within",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Moving On",
           "tape": false,
           "encore": 0,
           "cover": null,
@@ -214,21 +418,7 @@
           "info": null
         },
         {
-          "name": "Love Bombs",
-          "tape": false,
-          "encore": 0,
-          "cover": null,
-          "info": null
-        },
-        {
-          "name": "Rotherhithe",
-          "tape": false,
-          "encore": 0,
-          "cover": null,
-          "info": null
-        },
-        {
-          "name": "Lagoon Blue",
+          "name": "Flux",
           "tape": false,
           "encore": 0,
           "cover": null,
@@ -447,7 +637,7 @@
           "info": null
         },
         {
-          "name": "Blue",
+          "name": "Lagoon Blue",
           "tape": false,
           "encore": 0,
           "cover": null,
@@ -2317,7 +2507,7 @@
           "info": null
         },
         {
-          "name": "Blue",
+          "name": "Lagoon Blue",
           "tape": false,
           "encore": 0,
           "cover": null,
@@ -2530,7 +2720,7 @@
           "info": null
         },
         {
-          "name": "Blue",
+          "name": "Lagoon Blue",
           "tape": false,
           "encore": 0,
           "cover": null,
@@ -2749,7 +2939,7 @@
           "info": null
         },
         {
-          "name": "Blue",
+          "name": "Lagoon Blue",
           "tape": false,
           "encore": 0,
           "cover": null,
@@ -2857,7 +3047,7 @@
           "info": "Live debut"
         },
         {
-          "name": "Blue",
+          "name": "Lagoon Blue",
           "tape": false,
           "encore": 0,
           "cover": null,
