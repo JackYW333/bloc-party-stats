@@ -1,8 +1,22 @@
 {
-  "lastUpdated": "2026-11-29T15:25:21.472Z",
-  "total": 1179,
+  "lastUpdated": "2026-11-30T18:57:38.490Z",
+  "total": 1180,
   "totalWithSetlist": 949,
   "setlists": [
+    {
+      "id": "34fb9ab",
+      "date": "2026-12-02",
+      "venue": "The OVO Hydro",
+      "city": "Glasgow",
+      "state": "Scotland",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "lat": 55.8333333,
+      "lng": -4.25,
+      "tour": "Bloc Party and Interpol UK & EU Co-Headline Tour",
+      "setlistFmUrl": "https://www.setlist.fm/setlist/bloc-party/2026/the-ovo-hydro-glasgow-scotland-34fb9ab.html",
+      "songs": []
+    },
     {
       "id": "b4fb9b2",
       "date": "2026-11-30",
