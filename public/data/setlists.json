@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T15:28:56.334Z",
+  "lastUpdated": "2026-12-06T11:39:44.996Z",
   "total": 1180,
   "totalWithSetlist": 951,
   "setlists": [
@@ -87,7 +87,7 @@
           "info": null
         },
         {
-          "name": "Blue",
+          "name": "Lagoon Blue",
           "tape": false,
           "encore": 0,
           "cover": null,
@@ -433,7 +433,7 @@
           "info": null
         },
         {
-          "name": "22.01.22",
+          "name": "Clark Kent",
           "tape": false,
           "encore": 0,
           "cover": null,
@@ -441,6 +441,20 @@
         },
         {
           "name": "The Prayer",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Worst Birthday Ever",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Rotherhithe",
           "tape": false,
           "encore": 0,
           "cover": null,
@@ -468,28 +482,7 @@
           "info": null
         },
         {
-          "name": "Clark Kent",
-          "tape": false,
-          "encore": 0,
-          "cover": null,
-          "info": null
-        },
-        {
-          "name": "Moving On",
-          "tape": false,
-          "encore": 0,
-          "cover": null,
-          "info": null
-        },
-        {
           "name": "Different Drugs",
-          "tape": false,
-          "encore": 0,
-          "cover": null,
-          "info": null
-        },
-        {
-          "name": "Lagoon Blue",
           "tape": false,
           "encore": 0,
           "cover": null,
@@ -503,14 +496,14 @@
           "info": null
         },
         {
-          "name": "Rotherhithe",
+          "name": "Lagoon Blue",
           "tape": false,
           "encore": 0,
           "cover": null,
           "info": null
         },
         {
-          "name": "Helicopter",
+          "name": "Moving On",
           "tape": false,
           "encore": 0,
           "cover": null,
@@ -524,7 +517,7 @@
           "info": null
         },
         {
-          "name": "This Modern Love",
+          "name": "Helicopter",
           "tape": false,
           "encore": 0,
           "cover": null,
@@ -532,6 +525,13 @@
         },
         {
           "name": "Flux",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "This Modern Love",
           "tape": false,
           "encore": 0,
           "cover": null,
@@ -630,7 +630,7 @@
           "info": null
         },
         {
-          "name": "Blue",
+          "name": "Lagoon Blue",
           "tape": false,
           "encore": 0,
           "cover": null,
