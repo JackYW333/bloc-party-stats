@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T21:56:52.945Z",
+  "lastUpdated": "2026-12-13T17:18:37.940Z",
   "total": 1180,
   "totalWithSetlist": 951,
   "setlists": [
@@ -5840,7 +5840,7 @@
     {
       "id": "134325c5",
       "date": "2025-11-08",
-      "venue": "Ciudad Empresarial",
+      "venue": "Parque Ciudad Empresarial",
       "city": "Santiago",
       "state": "Región Metropolitana",
       "country": "Chile",
@@ -5848,7 +5848,7 @@
       "lat": -33.426,
       "lng": -70.567,
       "tour": "20 Years of Bloc Party",
-      "setlistFmUrl": "https://www.setlist.fm/setlist/bloc-party/2025/ciudad-empresarial-santiago-chile-134325c5.html",
+      "setlistFmUrl": "https://www.setlist.fm/setlist/bloc-party/2025/parque-ciudad-empresarial-santiago-chile-134325c5.html",
       "songs": [
         {
           "name": "Every Time Is the Last Time",
@@ -91102,7 +91102,7 @@
     {
       "id": "53d35f75",
       "date": "2007-05-13",
-      "venue": "Rolling Stone",
+      "venue": "Alcatraz",
       "city": "Milan",
       "state": "Lombardy",
       "country": "Italy",
@@ -91110,12 +91110,124 @@
       "lat": 45.4642693810258,
       "lng": 9.1895055770874,
       "tour": "A Weekend in the City",
-      "setlistFmUrl": "https://www.setlist.fm/setlist/bloc-party/2007/rolling-stone-milan-italy-53d35f75.html",
+      "setlistFmUrl": "https://www.setlist.fm/setlist/bloc-party/2007/alcatraz-milan-italy-53d35f75.html",
       "songs": [
+        {
+          "name": "Song for Clay (Disappear Here)",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Positive Tension",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Hunting for Witches",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Waiting for the 7.18",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
         {
           "name": "Banquet",
           "tape": false,
           "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Where Is Home?",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "This Modern Love",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "The Prayer",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Two More Years",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Uniform",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "So Here We Are",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Like Eating Glass",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "I Still Remember",
+          "tape": false,
+          "encore": 1,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "She's Hearing Voices",
+          "tape": false,
+          "encore": 1,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "SRXT",
+          "tape": false,
+          "encore": 1,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Helicopter",
+          "tape": false,
+          "encore": 1,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "The Pioneers",
+          "tape": false,
+          "encore": 2,
           "cover": null,
           "info": null
         }
