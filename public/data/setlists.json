@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T12:49:00.560Z",
+  "lastUpdated": "2026-12-27T09:59:39.467Z",
   "total": 1180,
   "totalWithSetlist": 951,
   "setlists": [
@@ -9439,7 +9439,7 @@
     {
       "id": "735d0609",
       "date": "2025-07-12",
-      "venue": "Iberdrola Music",
+      "venue": "Ouigo",
       "city": "Madrid",
       "state": "Autonomous Region of Madrid",
       "country": "Spain",
@@ -9447,7 +9447,7 @@
       "lat": 40.4165020941502,
       "lng": -3.70256423950195,
       "tour": "20 Years of Bloc Party",
-      "setlistFmUrl": "https://www.setlist.fm/setlist/bloc-party/2025/iberdrola-music-madrid-spain-735d0609.html",
+      "setlistFmUrl": "https://www.setlist.fm/setlist/bloc-party/2025/ouigo-madrid-spain-735d0609.html",
       "songs": [
         {
           "name": "So Here We Are",
